@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="description" content="VIP BRICKS PRIVATE LIMITED - Premium brick manufacturing and bulk construction material supply in Bihar. Trusted by builders, contractors and developers for quality, reliability and timely delivery.">
+  <meta name="keywords" content="bricks manufacturer Bihar, fly ash bricks, red bricks, construction material supply, bulk bricks Patna, VIP BRICKS, Bihar construction, building materials">
+  <meta name="author" content="VIP BRICKS PRIVATE LIMITED">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="VIP BRICKS - Building Bihar's Future, One Brick at a Time">
+  <meta property="og:description" content="Premium brick manufacturing & bulk supply for residential, commercial and infrastructure projects. Get factory rates today.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://placehold.co/1200x630/1a1a1a/d93e3e?text=VIP+BRICKS+PREMIUM">
+  <meta property="og:url" content="https://www.vipbricks.in">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1a1a1a">
+  <title>VIP BRICKS | Premium Brick Manufacturing & Bulk Supply in Bihar</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Google Fonts: Premium Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --premium-red: #d93e3e;
+      --deep-red: #b32b2b;
+      --charcoal-black: #1a1a1a;
+      --steel-gray: #5c5c5c;
+      --light-gray: #f4f4f4;
+      --white: #ffffff;
+      --glass-bg: rgba(26, 26, 26, 0.7);
+      --glass-border: rgba(255, 255, 255, 0.15);
+      --font-primary: 'Inter', sans-serif;
+      --font-display: 'Outfit', sans-serif;
+      --transition: 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-primary);
+      background-color: var(--white);
+      color: var(--charcoal-black);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .navbar-brand, .display-font {
+      font-family: var(--font-display);
+      font-weight: 700;
+    }
+
+    .section-padding {
+      padding: 5rem 0;
+    }
+
+    /* Premium Glassmorphism Effects */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+      border-radius: 24px;
+      transition: all 0.4s ease;
+    }
+
+    .dark-glass {
+      background: rgba(26, 26, 26, 0.8);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--white);
+    }
+
+    .btn-premium {
+      background: var(--premium-red);
+      border: none;
+      color: white;
+      font-weight: 600;
+      padding: 0.8rem 2.2rem;
+      border-radius: 50px;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 20px rgba(217, 62, 62, 0.3);
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .btn-premium:hover {
+      background: var(--deep-red);
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(217, 62, 62, 0.4);
+      color: white;
+    }
+
+    .btn-outline-light-custom {
+      border: 2px solid white;
+      color: white;
+      font-weight: 600;
+      padding: 0.7rem 2rem;
+      border-radius: 50px;
+      background: transparent;
+      transition: all 0.3s;
+    }
+
+    .btn-outline-light-custom:hover {
+      background: white;
+      color: var(--charcoal-black);
+    }
+
+    .section-title {
+      font-size: 2.8rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      color: var(--charcoal-black);
+      position: relative;
+    }
+
+    .section-subtitle {
+      color: var(--steel-gray);
+      font-size: 1.2rem;
+      margin-bottom: 3rem;
+      font-weight: 500;
+    }
+
+    .text-red {
+      color: var(--premium-red);
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(26, 26, 26, 0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 0.8rem 0;
+      transition: all 0.3s;
+    }
+
+    .navbar-brand {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: white !important;
+      letter-spacing: -0.5px;
+    }
+
+    .navbar-brand span {
+      color: var(--premium-red);
+    }
+
+    .nav-link {
+      color: rgba(255, 255, 255, 0.85) !important;
+      font-weight: 500;
+      margin: 0 0.5rem;
+      transition: 0.3s;
+      font-size: 0.95rem;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--premium-red) !important;
+    }
+
+    /* Hero */
+    .hero-section {
+      background: linear-gradient(135deg, #0d0d0d 0%, #2a2a2a 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      color: white;
+    }
+
+    .hero-bg-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://placehold.co/1920x1080/1a1a1a/d93e3e?text=Industrial+Brick+Manufacturing') center/cover no-repeat;
+      opacity: 0.2;
+      z-index: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .counter {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--premium-red);
+    }
+
+    /* Product Cards */
+    .product-card {
+      background: white;
+      border-radius: 28px;
+      padding: 2rem;
+      transition: all 0.4s ease;
+      border: 1px solid #eee;
+      height: 100%;
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 30px 50px rgba(0,0,0,0.12);
+      border-color: var(--premium-red);
+    }
+
+    .icon-box {
+      width: 70px;
+      height: 70px;
+      background: rgba(217, 62, 62, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20px;
+      font-size: 2rem;
+      color: var(--premium-red);
+      margin-bottom: 1.5rem;
+    }
+
+    /* Timeline */
+    .timeline-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .timeline-icon {
+      width: 60px;
+      height: 60px;
+      background: var(--premium-red);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 10px 25px rgba(217,62,62,0.3);
+    }
+
+    /* Gallery */
+    .gallery-item {
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      transition: 0.5s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Floating Buttons */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      background: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+      z-index: 999;
+      transition: 0.3s;
+    }
+
+    .floating-call {
+      position: fixed;
+      bottom: 30px;
+      right: 100px;
+      background: var(--charcoal-black);
+      color: white;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--premium-red);
+      color: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      opacity: 0;
+      transition: 0.3s;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+    }
+
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2.2rem;
+      }
+      .floating-call {
+        bottom: 20px;
+        right: 80px;
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Schema Markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Corporation",
+  "name": "VIP BRICKS PRIVATE LIMITED",
+  "description": "Premium brick manufacturing and bulk construction material supply company based in Bihar, India.",
+  "url": "https://www.vipbricks.in",
+  "telephone": "+919955081338",
+  "areaServed": ["Patna", "Gaya", "Nalanda", "Muzaffarpur", "Darbhanga", "Bhagalpur", "Purnia", "Jehanabad", "Nawada"],
+  "makesOffer": ["First Class Red Bricks", "Fly Ash Bricks", "Brick Aggregates", "Bulk Construction Material"]
+}
+</script>
+
+<!-- Sticky Navigation -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">VIP <span>BRICKS</span></a>
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#infrastructure">Infrastructure</a></li>
+        <li class="nav-item"><a class="nav-link" href="#dealer">Dealer Network</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-2"><a href="#quote" class="btn btn-premium">Get Quote</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+  <div class="hero-bg-overlay"></div>
+  <div class="container hero-content">
+    <div class="row align-items-center min-vh-100">
+      <div class="col-lg-7" data-aos="fade-up">
+        <h1 class="display-3 fw-bold mb-3">Building Bihar's Future, <span class="text-red">One Brick at a Time</span></h1>
+        <p class="lead mb-4 opacity-90">Premium Brick Manufacturing & Bulk Supply Solutions for Residential, Commercial and Infrastructure Projects.</p>
+        <div class="d-flex flex-wrap gap-3 mb-5">
+          <a href="#quote" class="btn btn-premium btn-lg">Get Instant Quote</a>
+          <a href="#dealer" class="btn btn-outline-light-custom btn-lg">Become a Dealer</a>
+          <a href="https://wa.me/919955081338" target="_blank" class="btn btn-outline-light-custom btn-lg"><i class="fab fa-whatsapp me-2"></i>WhatsApp Sales</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="row g-3 mt-4 mt-lg-0" data-aos="fade-left">
+          <div class="col-6"><div class="stat-card"><div class="counter" data-target="100000">0</div><div class="small">Bricks Daily Capacity</div></div></div>
+          <div class="col-6"><div class="stat-card"><div class="counter" data-target="500">0</div><div class="small">Projects Served</div></div></div>
+          <div class="col-6"><div class="stat-card"><div class="counter" data-target="50">0</div><div class="small">Dealer Partners</div></div></div>
+          <div class="col-6"><div class="stat-card"><div class="counter" data-target="15">0</div><div class="small">Districts Covered</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section-padding bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="section-title">Premium <span class="text-red">Construction Materials</span></h2>
+        <p class="lead">VIP BRICKS PRIVATE LIMITED is Bihar's emerging leader in brick manufacturing and bulk construction material supply, trusted by top builders and infrastructure developers.</p>
+        <div class="glass-card p-4 mt-4">
+          <h5 class="fw-bold"><i class="fas fa-bullseye text-red me-2"></i>Mission</h5>
+          <p>Deliver premium quality construction materials with consistency and reliability.</p>
+          <h5 class="fw-bold mt-3"><i class="fas fa-eye text-red me-2"></i>Vision</h5>
+          <p>Become Bihar's most trusted construction material manufacturer.</p>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="row g-3">
+          <div class="col-6"><div class="glass-card p-3 text-center"><i class="fas fa-medal fa-2x text-red mb-2"></i><h5>Quality</h5></div></div>
+          <div class="col-6"><div class="glass-card p-3 text-center"><i class="fas fa-handshake fa-2x text-red mb-2"></i><h5>Integrity</h5></div></div>
+          <div class="col-6"><div class="glass-card p-3 text-center"><i class="fas fa-users fa-2x text-red mb-2"></i><h5>Customer Commitment</h5></div></div>
+          <div class="col-6"><div class="glass-card p-3 text-center"><i class="fas fa-leaf fa-2x text-red mb-2"></i><h5>Sustainability</h5></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title">Our Premium <span class="text-red">Products</span></h2>
+      <p class="section-subtitle">Engineered for strength, consistency and timely delivery.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3" data-aos="flip-left">
+        <div class="product-card text-center">
+          <div class="icon-box mx-auto"><i class="fas fa-cube"></i></div>
+          <h4>First Class Red Bricks</h4>
+          <p>Uniform shape, high compressive strength, ideal for load-bearing structures.</p>
+          <a href="#quote" class="btn btn-premium btn-sm">Get Quote</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="100">
+        <div class="product-card text-center">
+          <div class="icon-box mx-auto"><i class="fas fa-feather-alt"></i></div>
+          <h4>Fly Ash Bricks</h4>
+          <p>Eco-friendly, lightweight, thermal insulation, perfect for modern construction.</p>
+          <a href="#quote" class="btn btn-premium btn-sm">Get Quote</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="200">
+        <div class="product-card text-center">
+          <div class="icon-box mx-auto"><i class="fas fa-gem"></i></div>
+          <h4>Brick Aggregates</h4>
+          <p>Crushed brick chips for concrete, road base and landscaping applications.</p>
+          <a href="#quote" class="btn btn-premium btn-sm">Get Quote</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="flip-left" data-aos-delay="300">
+        <div class="product-card text-center">
+          <div class="icon-box mx-auto"><i class="fas fa-truck-loading"></i></div>
+          <h4>Bulk Material Supply</h4>
+          <p>Sand, aggregate, cement and complete project material packages.</p>
+          <a href="#quote" class="btn btn-premium btn-sm">Get Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Infrastructure Section -->
+<section id="infrastructure" class="section-padding bg-dark text-white">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="section-title text-white">Manufacturing <span class="text-red">Excellence</span></h2>
+    </div>
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-10">
+        <div class="d-flex flex-wrap justify-content-between timeline-steps">
+          <div class="timeline-step"><div class="timeline-icon">1</div><p>Raw Material</p></div>
+          <div class="timeline-step"><div class="timeline-icon">2</div><p>Molding</p></div>
+          <div class="timeline-step"><div class="timeline-icon">3</div><p>Drying</p></div>
+          <div class="timeline-step"><div class="timeline-icon">4</div><p>Firing</p></div>
+          <div class="timeline-step"><div class="timeline-icon">5</div><p>Testing</p></div>
+          <div class="timeline-step"><div class="timeline-icon">6</div><p>Dispatch</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-4"><i class="fas fa-check-circle fa-2x text-red mb-2"></i><p>Compression Testing</p></div>
+      <div class="col-6 col-md-4"><i class="fas fa-ruler-combined fa-2x text-red mb-2"></i><p>Uniform Dimensions</p></div>
+      <div class="col-6 col-md-4"><i class="fas fa-weight-hanging fa-2x text-red mb-2"></i><p>Consistent Strength</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Dealer Network -->
+<section id="dealer" class="section-padding">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="section-title">Dealer & <span class="text-red">Contractor Network</span></h2>
+        <div class="glass-card p-4 mb-3"><h5><i class="fas fa-map-marked-alt text-red me-2"></i>Dealer Benefits</h5><p>Exclusive territory, competitive margins, marketing support, priority supply.</p></div>
+        <div class="glass-card p-4"><h5><i class="fas fa-hard-hat text-red me-2"></i>Contractor Benefits</h5><p>Bulk pricing, dedicated account manager, project quotes, fast dispatch.</p></div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="glass-card p-4">
+          <h4 class="mb-3">Dealer Registration</h4>
+          <form>
+            <input type="text" class="form-control mb-2" placeholder="Name">
+            <input type="text" class="form-control mb-2" placeholder="Company Name">
+            <input type="text" class="form-control mb-2" placeholder="District">
+            <input type="tel" class="form-control mb-2" placeholder="Phone">
+            <input type="text" class="form-control mb-3" placeholder="Monthly Requirement">
+            <button class="btn btn-premium w-100">Register Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="section-padding bg-light">
+  <div class="container">
+    <h2 class="section-title text-center mb-5" data-aos="fade-up">Project <span class="text-red">Gallery</span></h2>
+    <div class="row g-3">
+      <div class="col-md-4 gallery-item"><img src="https://placehold.co/600x400/2a2a2a/d93e3e?text=VIP+Manufacturing+Unit" alt="Factory" class="img-fluid" loading="lazy"></div>
+      <div class="col-md-4 gallery-item"><img src="https://placehold.co/600x400/2a2a2a/d93e3e?text=Loading+Dispatch" alt="Dispatch" class="img-fluid" loading="lazy"></div>
+      <div class="col-md-4 gallery-item"><img src="https://placehold.co/600x400/2a2a2a/d93e3e?text=Infrastructure+Project" alt="Project" class="img-fluid" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Coverage & Quote -->
+<section id="quote" class="section-padding bg-dark text-white">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <h2 class="text-white">Coverage <span class="text-red">Across Bihar</span></h2>
+        <div class="row">
+          <div class="col-6"><p><i class="fas fa-map-pin text-red me-2"></i>Patna</p></div>
+          <div class="col-6"><p><i class="fas fa-map-pin text-red me-2"></i>Gaya</p></div>
+          <div class="col-6"><p><i class="fas fa-map-pin text-red me-2"></i>Nalanda</p></div>
+          <div class="col-6"><p><i class="fas fa-map-pin text-red me-2"></i>Muzaffarpur</p></div>
+          <div class="col-6"><p><i class="fas fa-map-pin text-red me-2"></i>Darbhanga</p></div>
+          <div class="col-6"><p><i class="fas fa-map-pin text-red me-2"></i>Bhagalpur</p></div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="glass-card dark-glass p-4">
+          <h3 class="mb-3">Get Today's Factory Rate</h3>
+          <form>
+            <input type="text" class="form-control mb-2" placeholder="Name">
+            <input type="tel" class="form-control mb-2" placeholder="Phone Number">
+            <input type="text" class="form-control mb-2" placeholder="District">
+            <input type="text" class="form-control mb-2" placeholder="Quantity Required">
+            <input type="text" class="form-control mb-3" placeholder="Project Type">
+            <button class="btn btn-premium w-100">Request Pricing</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section-padding">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-5" data-aos="fade-up">
+        <h2 class="section-title">Contact <span class="text-red">Us</span></h2>
+        <p><i class="fas fa-industry text-red me-2"></i>VIP BRICKS PRIVATE LIMITED</p>
+        <p><i class="fas fa-map-marker-alt text-red me-2"></i>Industrial Area, Patna, Bihar</p>
+        <p><i class="fas fa-phone text-red me-2"></i>+91 99550 81338</p>
+        <p><i class="fas fa-envelope text-red me-2"></i>info@vipbricks.in</p>
+        <div class="mt-3"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3597.123456!2d85.123456!3d25.612345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDM2JzQ0LjQiTiA4NcKwMDcnMjQuNCJF!5e0!3m2!1sen!2sin!4v1600000000000" width="100%" height="200" style="border:0; border-radius:16px;" allowfullscreen="" loading="lazy"></iframe></div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-up">
+        <div class="glass-card p-4">
+          <form>
+            <input type="text" class="form-control mb-3" placeholder="Name">
+            <input type="tel" class="form-control mb-3" placeholder="Mobile">
+            <input type="email" class="form-control mb-3" placeholder="Email">
+            <textarea class="form-control mb-3" rows="3" placeholder="Message"></textarea>
+            <button class="btn btn-premium">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white py-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4"><h5>VIP BRICKS</h5><p>Building Bihar's Future.</p></div>
+      <div class="col-md-4"><h5>Quick Links</h5><a href="#" class="text-white-50">Home</a><br><a href="#products" class="text-white-50">Products</a></div>
+      <div class="col-md-4"><h5>Follow Us</h5><i class="fab fa-facebook fa-lg me-2"></i><i class="fab fa-instagram fa-lg me-2"></i><i class="fab fa-linkedin fa-lg"></i></div>
+    </div>
+    <div class="text-center mt-3 text-white-50">© 2025 VIP BRICKS PRIVATE LIMITED.</div>
+  </div>
+</footer>
+
+<!-- Floating Elements -->
+<a href="https://wa.me/919955081338" class="floating-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:+919955081338" class="floating-call"><i class="fas fa-phone"></i> Call</a>
+<div class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
+
+  // Counter animation
+  const counters = document.querySelectorAll('.counter');
+  counters.forEach(counter => {
+    const updateCounter = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+      const increment = target / 100;
+      if(count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(updateCounter, 20);
+      } else {
+        counter.innerText = target.toLocaleString() + '+';
+      }
+    };
+    const observer = new IntersectionObserver(entries => {
+      if(entries[0].isIntersecting) { updateCounter(); observer.unobserve(counter); }
+    });
+    observer.observe(counter);
+  });
+
+  // Back to top
+  window.addEventListener('scroll', () => {
+    document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 500);
+  });
+  document.getElementById('backToTop').addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+</script>
+</body>
+</html>
